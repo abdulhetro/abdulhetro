@@ -25,10 +25,7 @@ const AbdulQadir = {
     role: "Entrepreneur",
     location: "Mumbai, India",
     learning: [
-        "JavaScript",
-        "React",
-        "Next.js",
-        "AI",
+        
         "Product Building"
     ],
 
