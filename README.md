@@ -235,29 +235,6 @@ viewBox="0 0 1600 500">
 </feMerge>
 </filter>
 
-<style>
-
-.title{
-font-family:Inter,sans-serif;
-font-size:70px;
-font-weight:700;
-fill:white;
-}
-
-.subtitle{
-font-family:Inter,sans-serif;
-font-size:28px;
-fill:#8b949e;
-}
-
-.small{
-font-family:Inter,sans-serif;
-font-size:20px;
-fill:#9ca3af;
-}
-
-</style>
-
 </defs>
 
 <rect
