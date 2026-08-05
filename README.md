@@ -149,7 +149,9 @@ I'm **Abdul Qadir**, an entrepreneur from **Mumbai, India**.
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=abdulhetro&theme=darkhub&no-frame=true&column=4&margin-w=15&margin-h=15"/>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abdulhetro&theme=github_dark&no-frame=true&column=4" alt="GitHub Trophies" />
+</p>
 
 </p>
 
