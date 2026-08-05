@@ -20,28 +20,17 @@
 
 # 👋 About Me
 
-```js
-const AbdulQadir = {
-    role: "Entrepreneur",
-    location: "Mumbai, India",
-    learning: [
-        
-        "Product Building"
-    ],
+<div align="center">
 
-    interests: [
-        "Startups",
-        "SaaS",
-        "Artificial Intelligence",
-        "Consumer Products",
-        "Business"
-    ],
+# 👋 About Me
 
-    motto: "Build products people love."
-}
-```
+I'm **Abdul Qadir**, an entrepreneur from **Mumbai, India**.
 
----
+🚀 Interested in **Startups**, **AI**, **Consumer Products**, and **Software**.
+
+🌱 Currently learning by building, reading, and experimenting.
+
+</div>
 
 # 🚀 Currently
 
