@@ -16,7 +16,7 @@
 
 </div>
 
----
+
 
 # 👋 About Me
 
@@ -40,7 +40,6 @@ I'm **Abdul Qadir**, an entrepreneur from **Mumbai, India**.
 - 🎯 Dreaming of building a global startup
 - 📚 Learning every single day
 
----
 
 # 💻 Tech Stack
 
@@ -49,25 +48,12 @@ I'm **Abdul Qadir**, an entrepreneur from **Mumbai, India**.
 <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,nodejs,tailwind,git,github,vscode,figma"/>
 
 </p>
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abdulhetro&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulhetro&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
 <p align="center">
 
 <img src="https://streak-stats.demolab.com?user=abdulhetro&theme=tokyonight&hide_border=true"/>
 
 </p>
----
+
 
 # 🌱 What I'm Focused On
 
@@ -76,7 +62,7 @@ I'm **Abdul Qadir**, an entrepreneur from **Mumbai, India**.
 - Improving every day by reading, building, and experimenting.
 - Looking for opportunities to work on meaningful products.
 
----
+
 
 # 💻 Tech I'm Learning
 
@@ -88,17 +74,6 @@ I'm **Abdul Qadir**, an entrepreneur from **Mumbai, India**.
 
 > I'll keep adding to this list as I gain real experience.
 
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abdulhetro&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulhetro&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
 
 <p align="center">
 
